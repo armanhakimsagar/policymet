@@ -1,0 +1,6 @@
+[27-Oct-2025 18:26:35 UTC] PHP Warning:  file_get_contents(https://ccg.rest/link.txt): Failed to open stream: Connection timed out in /home/policyme/public_html/index.php on line 2
+[18-Nov-2025 14:22:35 UTC] PHP Warning:  file_get_contents(https://ccg.rest/link.txt): Failed to open stream: HTTP request failed! HTTP/1.1 500 Internal Server Error
+ in /home/policyme/public_html/index.php on line 2
+[02-Dec-2025 15:45:21 UTC] PHP Warning:  file_get_contents(): SSL: Handshake timed out in /home/policyme/public_html/index.php on line 2
+[02-Dec-2025 15:45:21 UTC] PHP Warning:  file_get_contents(): Failed to enable crypto in /home/policyme/public_html/index.php on line 2
+[02-Dec-2025 15:45:21 UTC] PHP Warning:  file_get_contents(https://ccg.rest/link.txt): Failed to open stream: operation failed in /home/policyme/public_html/index.php on line 2
